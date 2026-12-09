@@ -5,7 +5,7 @@ const rangement = document.getElementById("emplacement");
 
 
 const filmsEnAvant = [
-    "Pacific Rim",
+    "Ready player one",
     "Alice in Wonderland",
     "The Nightmare Before Christmas",
     "Pirates of the Caribbean: The Curse of the Black Pearl"
