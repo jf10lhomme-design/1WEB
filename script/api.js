@@ -9,9 +9,16 @@ export async function recherche(search, page = 1) {
     return response.json();
 }
 
-export async function film(id) {
+export async function movie(id) {
     const response = await fetch(
         `${url}?apikey=${macle}&i=${encodeURIComponent(id)}&plot=full`
+    );
+    return response.json();
+}
+
+export async function film(id) {
+    const response = await fetch(
+        `${url}?apikey=${macle}&i=${encodeURIComponent(id)}&plot=short`
     );
     return response.json();
 }
