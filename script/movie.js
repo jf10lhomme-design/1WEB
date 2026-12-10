@@ -21,13 +21,12 @@ async function afficherFilm() {
     titre.textContent = film.Title;
     
     emplacement.innerHTML = `
-
-        <h1>${film.Title}</h1>
-
-        ${film.Poster !== "N/A" ? `<img src="${film.Poster}" alt="${film.Title}">` : ""}
-        
         <div>
-            <p>Description</p>
+            <h1>${film.Title}</h1>
+            ${film.Poster !== "N/A" ? `<img src="${film.Poster}" alt="${film.Title}">` : ""}
+        </div>
+        <div class="contenu-details-film">
+            <p class="titre-film">Description</p>
             <p><strong>Résumé :</strong> ${film.Plot && film.Plot !== "N/A" ? film.Plot : "Résumé indisponible."}</p>
             <p><strong>Genre :</strong> ${film.Genre && film.Genre !== "N/A" ? film.Genre : "Genre indisponible."}</p>
             <p><strong>Acteurs :</strong> ${film.Actors && film.Actors !== "N/A" ? film.Actors : "Acteurs indisponibles."}</p>

@@ -4,39 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recherche de films</title>
-
+    <link rel="stylesheet" href="style/web.css">
 </head>
 <body>
 
-    <header>
-        <a href="index.html">
-            <span >7<sup>e</sup></span>
+    <header class="haut-de-page">
+        <a class="marque" href="index.html">
+            <span class="symbole-marque">7<sup>e</sup></span>
             <span>Le Septième Épi</span>
         </a>
-        <nav>
+        <nav class="navigation-principale">
             <a href="index.html">À l'affiche</a>
             <a href="search.html">Recherche</a>
         </nav>
     </header>
 
-    <main >
-        <section>
+    <main class="contenu-principal">
+        <section class="introduction">
             <p>Catalogue</p>
             <h1>Trouvez votre prochain film</h1>
         </section>
 
 
-        <div>
+        <div class="barre-recherche">
             <label for="filter">Rechercher un film</label>
             <input type="search" id="filter"/>
-            <label>
+            <label class="bascule-resumes">
                 <input type="checkbox" id="detail">
                 <span>Montrer les résumés</span>
             </label>
         </div>
 
 
-        <div id="resultat">
+        <div id="resultat" class="grille-films">
             <p>Saisissez un titre pour rechercher des films.</p>
         </div>
     </main>

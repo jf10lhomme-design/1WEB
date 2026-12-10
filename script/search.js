@@ -40,6 +40,7 @@ function afficherMessage(message) {
     // On vide la zone de résultat avant d'afficher le message puis
     resultat.replaceChildren();
     const paragraphe = document.createElement("p");
+    paragraphe.className = "message";
     paragraphe.textContent = message;
     resultat.appendChild(paragraphe);
 }

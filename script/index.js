@@ -79,7 +79,7 @@ async function chargement(titres) {
                     : ""}
                 <p><strong>Résumé :</strong> ${resume}</p>
                 <a href="movie.html?id=${movie.imdbID}">
-                    <br>En savoir plus
+                    En savoir plus
                 </a>
             </article>
         `;
