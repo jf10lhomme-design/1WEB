@@ -1,12 +1,12 @@
 
 :root{
-    --couleur-texte: #339719d3;
-    --couleur-texte-secondaire: #1d5310d3;
-    --couleur-fond: #17130f;
-    --couleur-fond-secondaire: #211b16;
-    --couleur-or: #d7ad57;
-    --couleur-or-clair: #efcf8a;
-    --line: rgb(215 173 87 / 22%);
+    --couleur-texte: #183b2a;
+    --couleur-texte-secondaire: #31543b;
+    --couleur-fond: #d8ead2;
+    --couleur-fond-secondaire: #fff9e6;
+    --couleur-jaune-fonce: #684700;
+    --couleur-jaune-clair: #ffd84d;
+    --line: #71866b;
     --couleur-bordure: var(--line);
 }
 
@@ -20,7 +20,7 @@
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    color: var(--couleur-texte);
+    color: var(--couleur-jaune-clair);
     font-size: 1.25rem;
     font-weight: 700;
     text-decoration: none;
@@ -32,9 +32,9 @@
     width: 42px;
     height: 42px;
     place-items: center;
-    border: 1px solid var(--couleur-or);
+    border: 1px solid var(--couleur-jaune-clair);
     border-radius: 50%;
-    color: var(--couleur-or-clair);
+    color: var(--couleur-jaune-clair);
     line-height: 1;
 }
 
@@ -45,7 +45,7 @@
 
 
 .titre-film {
-    color: var(--couleur-or) !important;
+    color: var(--couleur-jaune-fonce) !important;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 0.72rem;
     font-weight: 700;
@@ -106,11 +106,12 @@
 
 .affichefilm a,
 .lien-film {
-    color: var(--couleur-or-clair);
+    color: var(--couleur-jaune-fonce);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 0.85rem;
     font-weight: 700;
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 
@@ -149,7 +150,7 @@
     overflow-y: auto;
     padding: 0.85rem;
     color: var(--couleur-texte);
-    background: rgb(12 23 15 / 96%);
+    background: rgb(255 253 244 / 97%);
     opacity: 0;
     transition: opacity 160ms ease-in-out;
 }
@@ -262,12 +263,12 @@
     border: 1px solid var(--couleur-bordure);
     border-radius: 2px;
     outline: none;
-    background: #0c170f;
+    background: var(--couleur-fond-secondaire);
 }
 
 
 .barre-recherche input[type="search"]:focus {
-    border-color: var(--couleur-or);
+    border-color: var(--couleur-jaune-fonce);
     box-shadow: 0 0 0 3px rgb(255 214 90 / 20%);
 }
 
@@ -283,10 +284,10 @@
 .bouton {
     min-height: 44px;
     padding: 0.7rem 1.25rem;
-    color: #142016;
+    color: var(--couleur-texte);
     border: 0;
     border-radius: 2px;
-    background: var(--couleur-or);
+    background: var(--couleur-jaune-clair);
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 700;
     cursor: pointer;
@@ -294,7 +295,7 @@
 
 
 .bouton:hover {
-    background: var(--couleur-or-clair);
+    background: #f8e49c;
 }
 
 
@@ -344,7 +345,7 @@
 
 
 .details-film strong {
-    color: var(--couleur-or-clair);
+    color: var(--couleur-jaune-fonce);
 }
 
 
@@ -354,9 +355,7 @@ body{
     margin: 0;
     color: var(--couleur-texte);
     font-family:  candara, serif;
-    background:
-        radial-gradient(circle at 50% -20%, rgb(215 173 87 / 10%), transparent 30rem),
-        var(--couleur-fond);
+    background: linear-gradient(135deg, var(--couleur-fond) 0%, #fff0b3 52%, #f2cd55 100%);
 
 }
 
@@ -366,14 +365,27 @@ a{
 }
 
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--couleur-texte);
+    outline-offset: 3px;
+}
+
+
 .haut-de-page{
     display: flex;
     align-items: center;
     justify-content: space-between;
     min-height: 82px;
     padding: 0 max(1.25rem, calc((100% - 1180px) / 2));
-    border-bottom: 1px solid var(--line);
-    background: rgb(23 19 15 / 92%);
+    border-bottom: 1px solid var(--couleur-jaune-clair);
+    background: var(--couleur-texte);
+}
+
+
+.haut-de-page a:focus-visible {
+    outline-color: var(--couleur-jaune-clair);
 }
 
 
@@ -384,16 +396,17 @@ a{
 
 
 .navigation-principale a{
-    color: var(--couleur-texte-secondaire);
+    color: var(--couleur-fond-secondaire);
     font-size: 0.9rem;
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
 }
 
 
 .navigation-principale a:hover,
 .navigation-principale a:focus-visible,
 .navigation-principale .active{
-    color: var(--couleur-or);
+    color: var(--couleur-jaune-clair);
 }
 
 
